@@ -137,4 +137,25 @@ public class UDIFHeader {
 			xmlOffset + xmlLength < bp.length();
 	}
 
+	/**
+	 * {@return the offset of the data fork}
+	 */
+	public long getDataForkOffset() {
+		return dataForkOffset;
+	}
+
+	/**
+	 * {@return the offset of the xml property list}
+	 */
+	public long getXmlOffset() {
+		return xmlOffset;
+	}
+
+	/**
+	 * {@return the length of the xml property list}
+	 */
+	public long getXmlLength() {
+		return xmlLength;
+	}
+
 }
